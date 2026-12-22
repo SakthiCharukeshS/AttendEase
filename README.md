@@ -1,3 +1,15 @@
+> **This is a modified fork of [AttendEase by midhunann](https://github.com/midhunann/AttendEase).**
+>
+> Added here:
+> - **What-if calculator:** enter classes to attend or miss and see the new percentage.
+> - **Leave planner:** save your weekly timetable, pick leave dates and see the effect on each subject. It doesn't account for holidays.
+>
+> **Install:** this version isn't on the Chrome Web Store, and the store links below install the original. Click **Code → Download ZIP**, unzip it, open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and select the folder containing `manifest.json`. Turn off the store version first.
+>
+> Please check important leave decisions against the portal.
+
+---
+
 # ![AttendEase Logo](attend-ease-48.png) AttendEase 
 Maximize your bunks! Skip as many classes as possible while maintaining at least 75% attendance.
 
